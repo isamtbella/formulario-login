@@ -1,8 +1,15 @@
-# Projeto de Formulário de Acesso
- ![Projeto preview](https://github.com/isamtbella/formsignin/blob/master/assets/formulario.png?raw=true)
+# Formulário de Acesso
 
-Esse projeto foi realizado durante o curso FrontStart com o objetivo de aprender HTML e CSS voltados para formulários.
+![Projeto preview](assets/formulario.png)
 
-### Aprendizados
-- Tags HTML para formulários como: form, input, checkbox;
-- CSS: posicionar elementos usando display inline block e position absolute.
+Projeto realizado durante o curso **FrontStart**, com o objetivo de praticar HTML e CSS aplicados a formulários.
+
+🔗 **Ver online:** https://isamtbella.github.io/formsignin
+
+## Tecnologias
+- HTML5
+- CSS3
+
+## Aprendizados
+- Tags HTML para formulários: `form`, `input`, `checkbox`
+- Posicionamento de elementos com `display: inline-block` e `position: absolute`
