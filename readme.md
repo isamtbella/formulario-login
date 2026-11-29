@@ -4,8 +4,6 @@
 
 Projeto realizado durante o curso **FrontStart**, com o objetivo de praticar HTML e CSS aplicados a formulários.
 
-🔗 **Ver online:** https://isamtbella.github.io/formsignin
-
 ## Tecnologias
 - HTML5
 - CSS3
